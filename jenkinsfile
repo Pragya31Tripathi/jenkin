@@ -1,16 +1,17 @@
+
 pipeline {
     agent any
 
     stages {
-        stage('Build') {
+        stage('Hello') {
             steps {
-                echo 'Building the application'
+                echo 'Hello! Jenkins pipeline is working.'
             }
         }
 
-        stage('Test') {
+        stage('Build') {
             steps {
-                echo 'Running tests'
+                echo 'Build stage executed successfully.'
             }
         }
     }
